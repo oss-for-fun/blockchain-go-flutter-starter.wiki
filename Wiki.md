@@ -1,7 +1,6 @@
-Welcome to the blockchain-go-flutter-starter wiki!
+**Welcome to the blockchain-go-flutter-starter wiki!**
 
 스터디원들과 공유하기에 좋은 내용들 같이 적어주세요!😄
-
 
 # Solana
 - Install the Solana Tool Suite: https://docs.solana.com/cli/install-solana-cli-tools
